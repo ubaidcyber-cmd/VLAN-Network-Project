@@ -1,12 +1,17 @@
-# VLAN-Network-Project
-Cisco Packet Tracer VLAN Network Configuration and Practical Documentation.
-VLAN Network Practical Project
+# VLAN Network Practical Project
 
-Project Overview
+> Cisco Packet Tracer VLAN network configuration and practical documentation.
+
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Topic](https://img.shields.io/badge/Topic-VLAN-0A66C2?style=flat-square)
+
+📄 **[Read the full practical documentation (PDF)](VLAN_Network_Practical_Documentation.pdf)**
+
+## Project Overview
 
 This project demonstrates Virtual Local Area Network (VLAN) configuration using Cisco Packet Tracer.
 
-Objectives
+## Objectives
 
 - Understand VLAN concepts.
 - Configure VLANs on a network switch.
@@ -14,25 +19,22 @@ Objectives
 - Understand network segmentation.
 - Improve network organization and security.
 
-Tools Used
+## Tools Used
 
 - Cisco Packet Tracer
 
-Practical Work
+## Practical Work
 
 Created and documented a VLAN-based network topology using Cisco Packet Tracer.
 
-Learning Outcomes
+## Learning Outcomes
 
 - VLAN configuration fundamentals
 - Switch port assignment
 - Network segmentation
 - Basic VLAN troubleshooting
 
-Documentation
+## Author
 
-Refer to the uploaded VLAN Network Practical Documentation PDF.
-
-Author
-
-Ubaid ur Raza
+**Ubaid Ur Raza** · Cyber Security Student | Networking & Cybersecurity Learner
+[GitHub profile](https://github.com/ubaidcyber-cmd)
